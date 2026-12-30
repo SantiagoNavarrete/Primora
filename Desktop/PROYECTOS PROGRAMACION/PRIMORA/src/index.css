@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --label: #1f6f68;
+  --forest: #123b33;
+  --leaf: #5e9e74;
+  --kraft: #b98a5a;
+  --cream: #efe3cc;
+  --body: "Karla", sans-serif;
+  --display: "Limelight", Georgia, serif;
+
+  background: var(--cream);
+  color: var(--forest);
+  font-family: var(--body);
+  font-size: 16px;
+  font-synthesis: none;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--leaf);
+  color: #fff;
+}
